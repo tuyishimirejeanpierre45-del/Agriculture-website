@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant - AquaMind-AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="assistant-page">
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-water"></i>
+            <span>AquaMind-AI</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="analytics.html">Analytics</a></li>
+            <li><a href="assistant.html" class="active">Assistant</a></li>
+            <li><a href="weather.html">Weather</a></li>
+            <li><a href="settings.html">Settings</a></li>
+            <li><a href="signup.html" class="login-btn">Login/Signup</a></li>
+        </ul>
+    </nav>
+
+    <div class="assistant-container">
+        <h1>AI Assistant - Umufasha wawe</h1>
+        
+        <!-- Language Selector -->
+        <div class="language-selector">
+            <button class="lang-btn active" onclick="setLanguage('en')">English</button>
+            <button class="lang-btn" onclick="setLanguage('kin')">Kinyarwanda</button>
+        </div>
+
+        <!-- Chat Area -->
+        <div class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message ai">
+                    <i class="fas fa-robot"></i>
+                    <div class="message-content" id="welcomeMessage">
+                        Murakaza neza! Ndi umufasha wawe. Mbaza ikibazo icyo ari cyo cyose cy'ubuhinzi.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Questions -->
+            <div class="quick-questions">
+                <button onclick="askQuestion('soil')" class="question-chip">
+                    <span class="en">Soil moisture?</span>
+                    <span class="kin" style="display: none;">Ubuhehere bw'ubutaka?</span>
+                </button>
+                <button onclick="askQuestion('weather')" class="question-chip">
+                    <span class="en">Weather today?</span>
+                    <span class="kin" style="display: none;">Ikirere cy'uyu munsi?</span>
+                </button>
+                <button onclick="askQuestion('water')" class="question-chip">
+                    <span class="en">When to water?</span>
+                    <span class="kin" style="display: none;">Nyiragihe nkwiye kuhira?</span>
+                </button>
+                <button onclick="askQuestion('crops')" class="question-chip">
+                    <span class="en">Crop health?</span>
+                    <span class="kin" style="display: none;">Imiterere y'ibihingwa?</span>
+                </button>
+            </div>
+
+            <!-- Input Area -->
+            <div class="chat-input">
+                <input type="text" id="userInput" placeholder="Type your question here...">
+                <button onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Voice Feature (Simple) -->
+        <div class="voice-feature">
+            <p class="en">Or talk to me:</p>
+            <p class="kin" style="display: none;">Cyangwa mvugisha:</p>
+            <button onclick="startListening()" class="voice-btn">
+                <i class="fas fa-microphone"></i>
+                <span class="en">Click to Speak</span>
+                <span class="kin" style="display: none;">Kanda kugira ngo uvuge</span>
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 AquaMind-AI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

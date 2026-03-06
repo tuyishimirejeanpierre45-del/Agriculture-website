@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AquaMind-AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-water"></i>
+            <span>AquaMind-AI</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="analytics.html">Analytics</a></li>
+            <li><a href="assistant.html">Assistant</a></li>
+            <li><a href="weather.html">Weather</a></li>
+            <li><a href="settings.html">Settings</a></li>
+            <li><a href="signup.html" class="login-btn">Login/Signup</a></li>
+        </ul>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <div class="dashboard-container">
+        <h1>Farm Dashboard</h1>
+        
+        <!-- Status Cards -->
+        <div class="status-cards">
+            <div class="status-card">
+                <i class="fas fa-tint"></i>
+                <div class="status-info">
+                    <h3>Soil Moisture</h3>
+                    <div class="value" id="soil-moisture">65%</div>
+                    <div class="status">Good</div>
+                </div>
+            </div>
+            
+            <div class="status-card">
+                <i class="fas fa-temperature-high"></i>
+                <div class="status-info">
+                    <h3>Temperature</h3>
+                    <div class="value" id="temperature">28°C</div>
+                    <div class="status">Normal</div>
+                </div>
+            </div>
+            
+            <div class="status-card">
+                <i class="fas fa-water"></i>
+                <div class="status-info">
+                    <h3>Water Used Today</h3>
+                    <div class="value" id="water-used">120L</div>
+                    <div class="status">Saving 30%</div>
+                </div>
+            </div>
+            
+            <div class="status-card">
+                <i class="fas fa-seedling"></i>
+                <div class="status-info">
+                    <h3>Crop Health</h3>
+                    <div class="value" id="crop-health">85%</div>
+                    <div class="status">Healthy</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions">
+            <h2>Quick Actions</h2>
+            <div class="action-buttons">
+                <button onclick="waterNow()" class="action-btn">
+                    <i class="fas fa-hand-holding-water"></i>
+                    Water Now
+                </button>
+                <button onclick="checkWeather()" class="action-btn">
+                    <i class="fas fa-cloud-sun"></i>
+                    Check Weather
+                </button>
+                <button onclick="talkToAI()" class="action-btn">
+                    <i class="fas fa-comment"></i>
+                    Talk to AI
+                </button>
+                <button onclick="viewReport()" class="action-btn">
+                    <i class="fas fa-chart-line"></i>
+                    View Report
+                </button>
+            </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="recent-activity">
+            <h2>Recent Activity</h2>
+            <div class="activity-list" id="activity-list">
+                <div class="activity-item">
+                    <i class="fas fa-check-circle" style="color: #2ecc71;"></i>
+                    <span>10:30 AM - Watered Zone A (5 minutes)</span>
+                </div>
+                <div class="activity-item">
+                    <i class="fas fa-cloud-sun" style="color: #3498db;"></i>
+                    <span>09:15 AM - Weather check: No rain today</span>
+                </div>
+                <div class="activity-item">
+                    <i class="fas fa-tint" style="color: #2ecc71;"></i>
+                    <span>08:00 AM - Soil moisture: 65% (Good)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 AquaMind-AI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

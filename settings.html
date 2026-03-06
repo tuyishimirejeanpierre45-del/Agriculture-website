@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - AquaMind-AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="settings-page">
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-water"></i>
+            <span>AquaMind-AI</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="analytics.html">Analytics</a></li>
+            <li><a href="assistant.html">Assistant</a></li>
+            <li><a href="weather.html">Weather</a></li>
+            <li><a href="settings.html" class="active">Settings</a></li>
+            <li><a href="signup.html" class="login-btn">Login/Signup</a></li>
+        </ul>
+    </nav>
+
+    <div class="settings-container">
+        <h1>Settings</h1>
+        
+        <!-- Profile Settings -->
+        <div class="settings-section">
+            <h2><i class="fas fa-user"></i> Profile Settings</h2>
+            <div class="settings-form">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="fullName" value="John Farmer">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" value="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Phone</label>
+                    <input type="tel" id="phone" value="+250 788 123 456">
+                </div>
+                <div class="form-group">
+                    <label>Farm Location</label>
+                    <input type="text" id="location" value="Kigali, Rwanda">
+                </div>
+            </div>
+        </div>
+
+        <!-- Irrigation Settings -->
+        <div class="settings-section">
+            <h2><i class="fas fa-tint"></i> Irrigation Settings</h2>
+            <div class="settings-form">
+                <div class="form-group">
+                    <label>Auto-watering</label>
+                    <select id="autoWatering">
+                        <option value="on">Enabled</option>
+                        <option value="off">Disabled</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Moisture Threshold</label>
+                    <input type="range" id="moistureThreshold" min="0" max="100" value="60">
+                    <span id="thresholdValue">60%</span>
+                </div>
+                <div class="form-group">
+                    <label>Watering Schedule</label>
+                    <select id="wateringSchedule">
+                        <option value="auto">Automatic (AI)</option>
+                        <option value="morning">Morning only</option>
+                        <option value="evening">Evening only</option>
+                        <option value="custom">Custom</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Notification Settings -->
+        <div class="settings-section">
+            <h2><i class="fas fa-bell"></i> Notifications</h2>
+            <div class="settings-form">
+                <div class="checkbox-group">
+                    <input type="checkbox" id="notifySoil" checked>
+                    <label for="notifySoil">Alert when soil is dry</label>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="notifyWeather" checked>
+                    <label for="notifyWeather">Weather alerts</label>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="notifySystem" checked>
+                    <label for="notifySystem">System updates</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Language Settings -->
+        <div class="settings-section">
+            <h2><i class="fas fa-language"></i> Language</h2>
+            <div class="settings-form">
+                <div class="form-group">
+                    <label>Preferred Language</label>
+                    <select id="language">
+                        <option value="en">English</option>
+                        <option value="kin">Kinyarwanda</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Save Button -->
+        <div class="settings-actions">
+            <button onclick="saveSettings()" class="save-btn">
+                <i class="fas fa-save"></i> Save Changes
+            </button>
+            <button onclick="resetSettings()" class="reset-btn">
+                <i class="fas fa-undo"></i> Reset
+            </button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 AquaMind-AI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

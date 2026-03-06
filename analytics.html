@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - AquaMind-AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="analytics-page">
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-water"></i>
+            <span>AquaMind-AI</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="analytics.html" class="active">Analytics</a></li>
+            <li><a href="assistant.html">Assistant</a></li>
+            <li><a href="weather.html">Weather</a></li>
+            <li><a href="settings.html">Settings</a></li>
+            <li><a href="signup.html" class="login-btn">Login/Signup</a></li>
+        </ul>
+    </nav>
+
+    <div class="analytics-container">
+        <h1>Water Usage Analytics</h1>
+        
+        <!-- Summary Cards -->
+        <div class="summary-cards">
+            <div class="summary-card">
+                <h3>Total Water Saved</h3>
+                <div class="big-number">2,450L</div>
+                <p>This month</p>
+            </div>
+            <div class="summary-card">
+                <h3>Average Daily Use</h3>
+                <div class="big-number">120L</div>
+                <p>↓ 30% from last month</p>
+            </div>
+            <div class="summary-card">
+                <h3>Best Irrigation Day</h3>
+                <div class="big-number">Monday</div>
+                <p>Most efficient watering</p>
+            </div>
+        </div>
+
+        <!-- Simple Chart (using divs as bars) -->
+        <div class="chart-container">
+            <h2>Water Usage - Last 7 Days</h2>
+            <div class="simple-chart">
+                <div class="chart-bar" style="height: 80px;">Mon<br>80L</div>
+                <div class="chart-bar" style="height: 120px;">Tue<br>120L</div>
+                <div class="chart-bar" style="height: 95px;">Wed<br>95L</div>
+                <div class="chart-bar" style="height: 110px;">Thu<br>110L</div>
+                <div class="chart-bar" style="height: 70px;">Fri<br>70L</div>
+                <div class="chart-bar" style="height: 130px;">Sat<br>130L</div>
+                <div class="chart-bar" style="height: 90px;">Sun<br>90L</div>
+            </div>
+        </div>
+
+        <!-- Insights -->
+        <div class="insights">
+            <h2>AI Insights</h2>
+            <div class="insight-card">
+                <i class="fas fa-lightbulb"></i>
+                <p>You're saving 30% more water than traditional farming!</p>
+            </div>
+            <div class="insight-card">
+                <i class="fas fa-cloud-rain"></i>
+                <p>Rain predicted in 2 days - consider delaying irrigation</p>
+            </div>
+            <div class="insight-card">
+                <i class="fas fa-chart-line"></i>
+                <p>Your crops are 25% healthier than last season</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 AquaMind-AI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather - AquaMind-AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="weather-page">
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-water"></i>
+            <span>AquaMind-AI</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="analytics.html">Analytics</a></li>
+            <li><a href="assistant.html">Assistant</a></li>
+            <li><a href="weather.html" class="active">Weather</a></li>
+            <li><a href="settings.html">Settings</a></li>
+            <li><a href="signup.html" class="login-btn">Login/Signup</a></li>
+        </ul>
+    </nav>
+
+    <div class="weather-container">
+        <h1>Weather Forecast</h1>
+        
+        <!-- Location -->
+        <div class="location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Kigali, Rwanda</span>
+            <button onclick="refreshWeather()" class="refresh-btn">
+                <i class="fas fa-sync-alt"></i>
+            </button>
+        </div>
+
+        <!-- Current Weather -->
+        <div class="current-weather">
+            <div class="weather-icon">
+                <i class="fas fa-sun" id="weatherIcon"></i>
+            </div>
+            <div class="weather-temp" id="currentTemp">28°C</div>
+            <div class="weather-desc" id="weatherDesc">Sunny</div>
+        </div>
+
+        <!-- Weather Details -->
+        <div class="weather-details">
+            <div class="detail-item">
+                <i class="fas fa-tint"></i>
+                <span>Humidity: <span id="humidity">65%</span></span>
+            </div>
+            <div class="detail-item">
+                <i class="fas fa-wind"></i>
+                <span>Wind: <span id="wind">12 km/h</span></span>
+            </div>
+            <div class="detail-item">
+                <i class="fas fa-cloud-rain"></i>
+                <span>Rain Chance: <span id="rainChance">20%</span></span>
+            </div>
+        </div>
+
+        <!-- 5-Day Forecast -->
+        <h2>Next 5 Days</h2>
+        <div class="forecast-grid" id="forecastGrid">
+            <div class="forecast-day">
+                <div class="day">Monday</div>
+                <i class="fas fa-sun"></i>
+                <div class="temp">28°C</div>
+            </div>
+            <div class="forecast-day">
+                <div class="day">Tuesday</div>
+                <i class="fas fa-cloud-sun"></i>
+                <div class="temp">26°C</div>
+            </div>
+            <div class="forecast-day">
+                <div class="day">Wednesday</div>
+                <i class="fas fa-cloud-rain"></i>
+                <div class="temp">24°C</div>
+            </div>
+            <div class="forecast-day">
+                <div class="day">Thursday</div>
+                <i class="fas fa-cloud-sun"></i>
+                <div class="temp">25°C</div>
+            </div>
+            <div class="forecast-day">
+                <div class="day">Friday</div>
+                <i class="fas fa-sun"></i>
+                <div class="temp">27°C</div>
+            </div>
+        </div>
+
+        <!-- Irrigation Advice -->
+        <div class="irrigation-advice">
+            <h3>AI Irrigation Advice</h3>
+            <p id="irrigationAdvice">Light rain expected Wednesday. Consider delaying irrigation until Thursday.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 AquaMind-AI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
